@@ -1,0 +1,55 @@
+<header>
+.title test
+.geometry 800x600
+.script script.lua
+<styler>
+
+#body
+    .font-family Ubuntu
+
+>text
+    .color blue
+
+<design>
+
+text {
+    ;id textitem1
+    ;text Hello, World
+    ;class text
+}
+
+text {
+    ;id textitem2
+    ;text What about this
+}
+
+button {
+    ;id button1
+    ;text Click Me!
+}
+
+div {
+    ;id div1
+    .border-thickness 5px
+    .border-radius 3px
+    .padding 10px
+    .padding-left 5px
+    //;width 350px
+    //;height 250px
+    text {
+        ;text internal widget!
+    }
+    button {
+        ;text Cool button!
+        ;id button2
+    }
+    img {
+    ;src python-logo-master-v3-TM.png
+    ;width 300px
+    ;height 100px
+    ;id img-python
+    .border-thickness 5px
+    .border-radius 5px
+    .border-color #2b2b2b
+    }
+}
